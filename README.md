@@ -12,6 +12,8 @@ password security: it scores how strong a password is, generates strong ones,
 hashes text, and shows how weak passwords fall to a dictionary attack. Every
 feature is backed by a real algorithm — and by an automated test suite.
 
+![Sentinel terminal demo](docs/sentinel-demo.gif)
+
 ---
 
 ## Features
